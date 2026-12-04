@@ -36,7 +36,7 @@ CREATE TABLE `heroes` (
   `dodge_chance_basis_points` bigint UNSIGNED NOT NULL DEFAULT '0',
   `monsters_survived` int UNSIGNED NOT NULL DEFAULT '0',
   `rogue_card_upgrades` varchar(512) NOT NULL DEFAULT '[]'
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
 -- Dumping data for table `heroes`
